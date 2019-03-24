@@ -2,4 +2,7 @@ This is a remake of: https://gamejolt.com/games/onwards-and-upwards/141742
 
 Inspired by Star Wars: Dark forces 2
 
-Screenshots to come...
+***
+Battle Rifle:
+
+[[images/Spin_Battle_Rifle.gif]]
