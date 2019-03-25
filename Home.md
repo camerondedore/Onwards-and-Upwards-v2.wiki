@@ -1,6 +1,6 @@
 This is a remake of: https://gamejolt.com/games/onwards-and-upwards/141742
 
-Inspired by Jedi Knight Dark forces 2
+Inspired by Jedi Knight Dark Forces 2
 
 ***
 Battle Rifle:
