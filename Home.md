@@ -6,3 +6,7 @@ Inspired by Jedi Knight Dark Forces 2
 Battle Rifle:
 
 [[images/Spin_Battle_Rifle.gif]]
+
+Armor Group Leader:
+
+[[images/Spin_Armor_Group_Leader.gif]]
