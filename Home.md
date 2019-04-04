@@ -10,3 +10,7 @@ Battle Rifle:
 Armor Group Leader:
 
 [[images/Spin_Armor_Group_Leader.gif]]
+
+LSW 222:
+
+[[images/Spin_LSW_222.gif]]
