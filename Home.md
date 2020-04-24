@@ -3,14 +3,14 @@ This is a remake of: https://gamejolt.com/games/onwards-and-upwards/141742
 Inspired by Jedi Knight Dark Forces 2
 
 ***
-Battle Rifle:
+Shovel:
 
-[[images/Spin_Battle_Rifle.gif]]
+[[images/shovel.jpg]]
 
-Armor Group Leader:
+Mannplex Pistol:
 
-[[images/Spin_Armor_Group_Leader.gif]]
+[[images/mannplex-pistol.jpg]]
 
-LSW 222:
+Saco Carbine:
 
-[[images/Spin_LSW_222.gif]]
+[[images/saco-carbine.jpg]]
